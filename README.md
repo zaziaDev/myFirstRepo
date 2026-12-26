@@ -1,2 +1,2 @@
 # myFirstRepo
-This is my new first repository I created
+This is my first repository I created
